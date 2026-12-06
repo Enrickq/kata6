@@ -9,7 +9,7 @@ import java.util.List;
 
 public class InMemoryPersonRepository implements PersonStore {
     private final List<Person> people = List.of(
-            new Person(3, "Carla", Instant.EPOCH),
+            new Person(3, "Nora", Instant.EPOCH),
             new Person(1, "Ada", Instant.ofEpochSecond(946684800)),
             new Person(2, "Bruno", Instant.ofEpochSecond(978307200))
     );

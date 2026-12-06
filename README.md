@@ -19,7 +19,7 @@ java --enable-native-access=ALL-UNNAMED -jar target/kata6.jar memoria 2
 
 ```text
 2 | Bruno | 2001-01-01
-3 | Carla | 1970-01-01
+3 | Nora | 1970-01-01
 Total: 2
 ```
 
