@@ -41,7 +41,7 @@ El adaptador lee `birthday` como segundos desde el comienzo de la época Unix y 
 
 ## Repeticiones
 
-Las ramas previstas son `repeticion-1`, `repeticion-2` y `repeticion-3`. La primera usa los tres registros iniciales. La segunda cambia el nombre de la tercera persona en los dos orígenes. La tercera vuelve a los datos iniciales y comprueba el límite superior del filtro. Cada rama parte de la misma base y trabaja el puerto, la conexión, la consulta, el mapeo y el uso desde `Main`. La versión evaluable se publica en `main`.
+Las tres variantes verificadas están en `repeticion-1`, `repeticion-2` y `repeticion-3`. La primera usa los tres registros iniciales. La segunda cambia el nombre de la tercera persona en los dos orígenes. La tercera vuelve a los datos iniciales y comprueba el límite superior del filtro. Cada rama parte de la misma base y trabaja el puerto, la conexión, la consulta, el mapeo y el uso desde `Main`. La versión evaluable se publica en `main`.
 
 ## Verificación reproducible
 
@@ -64,3 +64,7 @@ java --enable-native-access=ALL-UNNAMED -jar target/kata6.jar sqlite 2 $db
 ```
 
 El mensaje de fallo identifica la base que no se pudo leer. Tras restaurarla, la consulta vuelve a mostrar dos personas. El modo SQLite `ro` impide que una lectura de un archivo ausente cree una base vacía.
+
+## Resultado de las tres sesiones
+
+En cada sesión se compiló y se comprobó su variante. SQLite y memoria devolvieron dos personas para el mínimo 2. La consulta con mínimo 99 devolvió cero filas. Con la base apartada, la lectura devolvió el código 1. La tercera variante incluye la prueba del mayor entero.
