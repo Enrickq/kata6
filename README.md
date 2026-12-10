@@ -2,7 +2,7 @@
 
 Una consulta lista las personas a partir de un identificador mínimo, en orden de identificador, y muestra el número de resultados. La misma consulta se puede ejecutar sobre SQLite o sobre una colección en memoria.
 
-**Vídeo** · Pendiente de incorporar el enlace de la grabación.
+**Vídeo** · [Ver la defensa de la Kata 6 en YouTube](https://youtu.be/E0vjXtFWaNs)
 
 ## Compilar y ejecutar
 
